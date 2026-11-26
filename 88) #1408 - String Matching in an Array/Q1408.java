@@ -2,10 +2,10 @@
 
 import java.util.*;
 
-class Solution1408 {
+class Solution1408{
     public List<String> stringMatching(String[] words) {
 
-        List<String> ans = new ArrayList<>();
+        List<String> list = new ArrayList<>();
         
         for(int i = 0; i < words.length; i++){
 
@@ -13,12 +13,12 @@ class Solution1408 {
 
                 if(words[j].contains(words[i])
                     && !words[i].equals(words[j])){
-                    ans.add(words[i]);
+                    list.add(words[i]);
                     break;
                 }
             }
         }
 
-        return ans;
+        return list;
     }
 }
