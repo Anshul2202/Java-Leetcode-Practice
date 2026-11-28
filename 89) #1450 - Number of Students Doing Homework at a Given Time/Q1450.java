@@ -1,6 +1,6 @@
 // 1450 - Number of Students Doing Homework at a Given Time
 
-class Solution1450 {
+class Solution1450{
     public int busyStudent(int[] startTime, int[] endTime, int queryTime) {
 
         int cnt = 0;
