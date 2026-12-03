@@ -2,7 +2,7 @@
 
 import java.util.*;
 
-class Solution1200 {
+class Solution1200{
     public List<List<Integer>> minimumAbsDifference(int[] arr) {
 
         List<List<Integer>> ans = new ArrayList<>();
