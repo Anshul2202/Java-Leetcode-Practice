@@ -1,4 +1,6 @@
-class Solution566 {
+// 566 - Reshape the Matrix
+
+class Solution566{
     public int[][] matrixReshape(int[][] mat, int r, int c) {
 
         if((mat.length * mat[0].length) != (r * c)) return mat;
